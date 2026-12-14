@@ -1,7 +1,7 @@
-# NYC Taxi Trips: KPI Dashboard (sample project)
+# CSV Dashboard Template (sample)
 
-Interactive KPI dashboard built on public data. This is a sample project, not a client project.
+A browser-only dashboard template. Drop a CSV file and get KPI tiles, a time chart, a breakdown chart, a distribution chart, filters and a data preview.
 
-- Data: NYC Taxi and Limousine Commission trip records, a 6,433-trip sample from March 2019, as distributed in the seaborn-data repository (may be modified from the original).
-- Analysis: SQL (SQLite) and Python (Pandas). Dashboard: HTML and JavaScript with Chart.js.
-- Shows trips, revenue, average fare and tip percentage (card trips only), daily revenue, revenue by pickup borough and trips by hour, with payment and borough filters.
+- The file is read in the browser with JavaScript and is not uploaded anywhere.
+- Column types (number, date, category) are detected automatically.
+- Built with HTML, JavaScript and Chart.js. Example data on the page is generated for the demo and is not real.
